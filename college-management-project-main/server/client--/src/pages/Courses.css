@@ -1,0 +1,211 @@
+/* -------------------- GENERAL -------------------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#ffffff;
+}
+
+.courses-page{
+    width:100%;
+}
+
+/* -------------------- HERO -------------------- */
+
+.courses-hero{
+    background:linear-gradient(135deg,#0d0d0d,#4b0082,#0d0d0d);
+    text-align:center;
+    padding:100px 20px;
+}
+
+.courses-hero h1{
+    font-size:58px;
+    color:#c084fc;
+    margin-bottom:20px;
+}
+
+.courses-hero p{
+    max-width:750px;
+    margin:auto;
+    color:#dddddd;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* -------------------- SECTION -------------------- */
+
+.course-section{
+    width:90%;
+    margin:80px auto;
+}
+
+.course-section h2{
+    text-align:center;
+    color:#c084fc;
+    font-size:40px;
+    margin-bottom:45px;
+}
+
+/* -------------------- GRID -------------------- */
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+/* -------------------- COURSE CARD -------------------- */
+
+.course-card{
+    background:#171717;
+    border:1px solid #7e22ce;
+    border-radius:18px;
+    padding:30px;
+    transition:.4s;
+    box-shadow:0 8px 25px rgba(0,0,0,.4);
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #9333ea;
+}
+
+.course-card h3{
+    color:#d8b4fe;
+    margin-bottom:20px;
+    font-size:27px;
+}
+
+.course-card p{
+    color:#dddddd;
+    margin-bottom:16px;
+    line-height:1.7;
+}
+
+.course-card strong{
+    color:#ffffff;
+}
+
+.course-card button{
+    margin-top:15px;
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:40px;
+    background:#8b5cf6;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.course-card button:hover{
+    background:#a855f7;
+    transform:scale(1.03);
+}
+
+/* -------------------- WHY SECTION -------------------- */
+
+.why-section{
+    width:90%;
+    margin:90px auto;
+    text-align:center;
+}
+
+.why-section h2{
+    color:#c084fc;
+    font-size:40px;
+    margin-bottom:45px;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.why-grid div{
+    background:#181818;
+    border:1px solid #8b5cf6;
+    border-radius:15px;
+    padding:30px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.why-grid div:hover{
+    background:#8b5cf6;
+    transform:translateY(-8px);
+}
+
+/* -------------------- CTA -------------------- */
+
+.cta-section{
+    width:90%;
+    margin:100px auto;
+    text-align:center;
+    background:linear-gradient(135deg,#4b0082,#7e22ce);
+    border-radius:20px;
+    padding:70px 20px;
+}
+
+.cta-section h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.cta-section p{
+    max-width:700px;
+    margin:auto;
+    color:#eeeeee;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.cta-section button{
+    margin-top:35px;
+    padding:15px 45px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#6b21a8;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cta-section button:hover{
+    transform:translateY(-5px);
+    background:#f3e8ff;
+}
+
+/* -------------------- RESPONSIVE -------------------- */
+
+@media(max-width:900px){
+
+.courses-hero{
+    padding:80px 20px;
+}
+
+.courses-hero h1{
+    font-size:42px;
+}
+
+.course-section h2,
+.why-section h2,
+.cta-section h2{
+    font-size:32px;
+}
+
+.course-card{
+    padding:25px;
+}
+
+}

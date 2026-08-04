@@ -1,79 +1,213 @@
+import React from "react";
+import "./About.css";
+
+const departments = [
+  "Computer Science",
+  "Information Technology",
+  "Mechanical Engineering",
+  "Civil Engineering",
+  "Electrical Engineering",
+  "Electronics & Communication",
+  "MBA",
+  "BCA",
+];
+
+const faculty = [
+  {
+    title: "Experienced Faculty",
+    desc: "Highly qualified professors with industry and research experience.",
+  },
+  {
+    title: "Student Mentoring",
+    desc: "Personal guidance and academic support for every student.",
+  },
+  {
+    title: "Research & Innovation",
+    desc: "Faculty actively involved in research, publications and innovation.",
+  },
+];
+
+const infrastructure = [
+  "Smart Classrooms",
+  "Computer Laboratories",
+  "Central Library",
+  "Innovation Lab",
+  "Sports Complex",
+  "Seminar Hall",
+  "Hostel Facility",
+  "Transportation",
+];
+
 function About() {
-
-  const styles = {
-    container: {
-      padding: "40px",
-      background: "#f4f8fb",
-      minHeight: "100vh",
-    },
-    banner: {
-      background: "linear-gradient(135deg,#0d6efd,#4facfe)",
-      color: "white",
-      padding: "40px",
-      textAlign: "center",
-      borderRadius: "15px",
-      marginBottom: "30px",
-    },
-    card: {
-      background: "white",
-      padding: "20px",
-      borderRadius: "15px",
-      boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
-      marginBottom: "20px",
-    },
-    grid: {
-      display: "grid",
-      gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))",
-      gap: "15px",
-      marginTop: "15px",
-    },
-    box: {
-      background: "#0d6efd",
-      color: "white",
-      padding: "15px",
-      borderRadius: "10px",
-      textAlign: "center",
-    },
-  };
-
   return (
-    <div style={styles.container}>
-      <div style={styles.banner}>
-        <h1>About Our College</h1>
-        <p>Empowering Students, Building Futures</p>
-      </div>
+    <div className="about-page">
 
-      <div style={styles.card}>
-        <h2>📖 College History</h2>
+      {/* Hero Section */}
+
+      <section className="about-hero">
+        <div className="overlay"></div>
+
+        <div className="hero-content">
+          <h1>About Our College</h1>
+
+          <p>
+            Empowering students with quality education, innovation,
+            leadership and career excellence.
+          </p>
+
+          <button>Explore More</button>
+        </div>
+      </section>
+
+      {/* History */}
+
+      <section className="history-section">
+
+        <div className="history-left">
+          <span>ABOUT US</span>
+
+          <h2>College History</h2>
+
+          <p>
+            Established with the vision of providing quality education,
+            our institution has grown into one of the leading colleges
+            offering undergraduate and postgraduate programs.
+          </p>
+
+          <p>
+            We believe in academic excellence, practical learning,
+            innovation, research and holistic development of students.
+            Our graduates are successfully working in reputed companies
+            across the country.
+          </p>
+
+          <button>Read More</button>
+
+        </div>
+
+        <div className="history-right">
+
+          <div className="history-card">
+            <h3>2006</h3>
+            <p>Established</p>
+          </div>
+
+          <div className="history-card">
+            <h3>3000+</h3>
+            <p>Students</p>
+          </div>
+
+          <div className="history-card">
+            <h3>250+</h3>
+            <p>Faculty</p>
+          </div>
+
+          <div className="history-card">
+            <h3>95%</h3>
+            <p>Placement</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* Departments */}
+
+      <section className="department-section">
+
+        <h2>Departments</h2>
+
         <p>
-          Established in 2005, our college provides quality education and modern
-          facilities to students.
+          Our institution offers a wide range of academic departments
+          focused on technical and professional education.
         </p>
-      </div>
 
-      <div style={styles.card}>
-        <h2>🏢 Departments</h2>
-        <div style={styles.grid}>
-          <div style={styles.box}>Computer Science</div>
-          <div style={styles.box}>Mechanical</div>
-          <div style={styles.box}>Civil</div>
-          <div style={styles.box}>Electrical</div>
-          <div style={styles.box}>MBA</div>
-          <div style={styles.box}>Electronics</div>
-        </div>
-      </div>
+        <div className="department-grid">
 
-      <div style={styles.card}>
-        <h2>🏫 Infrastructure</h2>
-        <div style={styles.grid}>
-          <div style={styles.box}>💻 Computer Labs</div>
-          <div style={styles.box}>📚 Library</div>
-          <div style={styles.box}>🏀 Sports Complex</div>
-          <div style={styles.box}>🏠 Hostel</div>
-          <div style={styles.box}>🍽 Cafeteria</div>
-          <div style={styles.box}>📶 Wi-Fi Campus</div>
+          {departments.map((dept, index) => (
+            <div className="department-card" key={index}>
+              <h3>{dept}</h3>
+            </div>
+          ))}
+
         </div>
-      </div>
+
+      </section>
+
+      {/* Faculty */}
+
+      <section className="faculty-section">
+
+        <h2>Faculty Details</h2>
+
+        <div className="faculty-grid">
+
+          {faculty.map((item, index) => (
+
+            <div className="faculty-card" key={index}>
+
+              <div className="icon-circle">
+                🎓
+              </div>
+
+              <h3>{item.title}</h3>
+
+              <p>{item.desc}</p>
+
+            </div>
+
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* Infrastructure */}
+
+      <section className="infra-section">
+
+        <h2>Infrastructure</h2>
+
+        <div className="infra-grid">
+
+          {infrastructure.map((item, index) => (
+
+            <div className="infra-card" key={index}>
+              {item}
+            </div>
+
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* Statistics */}
+
+      <section className="stats-section">
+
+        <div className="stat-box">
+          <h2>20+</h2>
+          <p>Years of Excellence</p>
+        </div>
+
+        <div className="stat-box">
+          <h2>20+</h2>
+          <p>Departments</p>
+        </div>
+
+        <div className="stat-box">
+          <h2>3000+</h2>
+          <p>Students</p>
+        </div>
+
+        <div className="stat-box">
+          <h2>250+</h2>
+          <p>Faculty Members</p>
+        </div>
+
+      </section>
+
     </div>
   );
 }
