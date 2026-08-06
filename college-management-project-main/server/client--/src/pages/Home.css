@@ -14,8 +14,6 @@ body{
     width:100%;
 }
 
-/* HERO */
-
 .hero{
     width:100%;
     min-height:100vh;
@@ -57,8 +55,6 @@ body{
     transform:translateY(-5px);
     box-shadow:0 0 20px #8a2be2;
 }
-
-/* INTRO */
 
 .intro{
     width:90%;
@@ -111,8 +107,6 @@ body{
     color:#d5d5d5;
 }
 
-/* PRINCIPAL */
-
 .principal{
     width:90%;
     margin:80px auto;
@@ -138,8 +132,6 @@ body{
     margin-top:25px;
     color:#b56cff;
 }
-
-/* VISION */
 
 .vision{
     width:90%;
@@ -171,8 +163,6 @@ body{
     color:#d2d2d2;
     line-height:1.8;
 }
-
-/* HIGHLIGHTS */
 
 .highlights{
     width:90%;
@@ -213,8 +203,6 @@ body{
     color:#d5d5d5;
     line-height:1.8;
 }
-
-/* RESPONSIVE */
 
 @media(max-width:900px){
 

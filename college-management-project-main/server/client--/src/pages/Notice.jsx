@@ -57,8 +57,6 @@ function Notice() {
 
       </section>
 
-      {/* Latest Notices */}
-
       <section className="notice-section">
 
         <h2>Latest Notices</h2>
@@ -82,8 +80,6 @@ function Notice() {
         </div>
 
       </section>
-
-      {/* Events */}
 
       <section className="notice-section">
 
@@ -109,8 +105,6 @@ function Notice() {
 
       </section>
 
-      {/* Circulars */}
-
       <section className="notice-section">
 
         <h2>Circulars</h2>
@@ -128,8 +122,6 @@ function Notice() {
         </div>
 
       </section>
-
-      {/* Downloads */}
 
       <section className="notice-section">
 

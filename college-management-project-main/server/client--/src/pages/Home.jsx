@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Home.css";
 
 const highlights = [
@@ -24,11 +25,14 @@ function Home() {
   return (
     <div className="home">
 
-      {/* Hero Section */}
-
       <section className="hero">
 
         <div className="hero-content">
+                  <img
+  src="/collegelogo.jpg"
+  alt="Gandhi Engineering College Logo"
+  className="college-logo"
+/>
 
           <h1>Welcome to Gandhi Engineering College</h1>
 
@@ -37,13 +41,13 @@ function Home() {
             innovation and excellence.
           </p>
 
-          <button>Explore Courses</button>
+          <Link to="/courses">
+  <button>Explore Courses</button>
+</Link>
 
         </div>
 
       </section>
-
-      {/* College Introduction */}
 
       <section className="intro">
 
@@ -52,7 +56,7 @@ function Home() {
           <h2>College Introduction</h2>
 
           <p>
-            ABC College is committed to providing quality education
+            Gandhi Engineering College is committed to providing quality education
             through academic excellence, innovation and practical
             learning. Our institution focuses on developing skilled,
             responsible and industry-ready graduates.
@@ -92,8 +96,6 @@ function Home() {
 
       </section>
 
-      {/* Principal Message */}
-
       <section className="principal">
 
         <h2>Principal's Message</h2>
@@ -108,9 +110,6 @@ function Home() {
         <h4>- Principal</h4>
 
       </section>
-
-      {/* Vision & Mission */}
-
       <section className="vision">
 
         <div className="vision-card">
@@ -138,8 +137,6 @@ function Home() {
         </div>
 
       </section>
-
-      {/* Campus Highlights */}
 
       <section className="highlights">
 

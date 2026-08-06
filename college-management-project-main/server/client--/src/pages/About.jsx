@@ -42,31 +42,36 @@ function About() {
   return (
     <div className="about-page">
 
-      {/* Hero Section */}
-
       <section className="about-hero">
         <div className="overlay"></div>
 
         <div className="hero-content">
-          <h1>Gandhi Engineering College</h1>
-          <h2>About Our College</h2>
-          <img
+                <img
   src="/collegelogo.jpg"
   alt="Gandhi Engineering College Logo"
   className="college-logo"
 />
+          <h1>Gandhi Engineering College</h1>
+          <h2>About Our College</h2>
+    
           <p>
             Empowering students with quality education, innovation,
             leadership and career excellence.
           </p>
 
-          <button>Explore More</button>
+          <button
+  onClick={() => {
+    document
+      .getElementById("history")
+      .scrollIntoView({ behavior: "smooth" });
+  }}
+>
+  Explore More
+</button>
         </div>
       </section>
 
-      {/* History */}
-
-      <section className="history-section">
+      <section id="history" className="history-section">
 
         <div className="history-left">
           <span>ABOUT US</span>
@@ -116,8 +121,6 @@ function About() {
 
       </section>
 
-      {/* Departments */}
-
       <section className="department-section">
 
         <h2>Departments</h2>
@@ -138,8 +141,6 @@ function About() {
         </div>
 
       </section>
-
-      {/* Faculty */}
 
       <section className="faculty-section">
 
@@ -167,8 +168,6 @@ function About() {
 
       </section>
 
-      {/* Infrastructure */}
-
       <section className="infra-section">
 
         <h2>Infrastructure</h2>
@@ -186,8 +185,6 @@ function About() {
         </div>
 
       </section>
-
-      {/* Statistics */}
 
       <section className="stats-section">
 

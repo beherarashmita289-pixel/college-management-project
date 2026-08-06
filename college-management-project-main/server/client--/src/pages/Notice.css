@@ -1,6 +1,3 @@
-/* ===========================
-   NOTICE PAGE
-=========================== */
 
 .notice-page{
     width:100%;
@@ -8,10 +5,6 @@
     color:white;
     min-height:100vh;
 }
-
-/* ===========================
-   HERO
-=========================== */
 
 .notice-hero{
     background:linear-gradient(135deg,#0d0d0d,#2b0d46,#0d0d0d);
@@ -33,10 +26,6 @@
     line-height:1.8;
 }
 
-/* ===========================
-   COMMON SECTION
-=========================== */
-
 .notice-section{
     width:90%;
     margin:70px auto;
@@ -50,10 +39,6 @@
     padding-left:15px;
 }
 
-/* ===========================
-   GRIDS
-=========================== */
-
 .notice-grid,
 .event-grid,
 .circular-grid,
@@ -62,10 +47,6 @@
     grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
     gap:25px;
 }
-
-/* ===========================
-   NOTICE CARD
-=========================== */
 
 .notice-card{
     background:#1a1a1a;
@@ -112,10 +93,6 @@
     background:#b56cff;
 }
 
-/* ===========================
-   EVENTS
-=========================== */
-
 .event-card{
     background:#1a1a1a;
     border:1px solid #8a2be2;
@@ -153,10 +130,6 @@
     background:#b56cff;
 }
 
-/* ===========================
-   CIRCULARS
-=========================== */
-
 .circular-card{
     background:#1a1a1a;
     border:1px solid #8a2be2;
@@ -170,10 +143,6 @@
     background:#8a2be2;
     transform:translateY(-8px);
 }
-
-/* ===========================
-   DOWNLOADS
-=========================== */
 
 .download-card{
     background:#1a1a1a;
@@ -206,10 +175,6 @@
 .download-card button:hover{
     background:#b56cff;
 }
-
-/* ===========================
-   RESPONSIVE
-=========================== */
 
 @media(max-width:768px){
 
