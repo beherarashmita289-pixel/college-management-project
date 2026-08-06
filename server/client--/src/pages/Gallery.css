@@ -1,0 +1,119 @@
+.gallery-wrapper {
+min-height: 100vh;
+padding: 40px 20px;
+background: #0d1117;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gallery-container {
+max-width: 1100px;
+margin: 0 auto;
+color: #c9d1d9;
+}
+
+.gallery-container h2 {
+text-align: center;
+color: #58a6ff;
+font-size: 32px;
+margin-bottom: 8px;
+font-weight: 700;
+}
+
+.gallery-sub {
+text-align: center;
+color: #8b949e;
+margin-bottom: 30px;
+font-size: 15px;
+}
+
+/* Category Filter Buttons */
+.filter-buttons {
+display: flex;
+justify-content: center;
+gap: 12px;
+margin-bottom: 35px;
+flex-wrap: wrap;
+}
+
+.filter-btn {
+background: #161b22;
+border: 1px solid #30363d;
+color: #8b949e;
+padding: 8px 20px;
+border-radius: 20px;
+cursor: pointer;
+font-size: 14px;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+background: #58a6ff;
+color: #0d1117;
+border-color: #58a6ff;
+box-shadow: 0 0 10px rgba(88, 166, 255, 0.4);
+}
+
+/* Image Grid Layout */
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+gap: 25px;
+}
+
+.gallery-card {
+position: relative;
+border-radius: 12px;
+overflow: hidden;
+border: 1px solid #30363d;
+background: #161b22;
+aspect-ratio: 4 / 3;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-card:hover {
+transform: translateY(-6px);
+border-color: #58a6ff;
+}
+
+.gallery-card img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+transform: scale(1.08);
+}
+
+/* Overlay Details on Hover */
+.card-overlay {
+position: absolute;
+inset: 0;
+background: linear-gradient(to top, rgba(13, 17, 23, 0.95) 0%, rgba(13, 17, 23, 0.2) 60%, transparent 100%);
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+padding: 18px;
+transition: opacity 0.3s ease;
+}
+
+.category-tag {
+font-size: 11px;
+text-transform: uppercase;
+letter-spacing: 1px;
+color: #3fb950;
+font-weight: 700;
+margin-bottom: 4px;
+}
+
+.card-overlay h3 {
+color: #f0f6fc;
+font-size: 16px;
+font-weight: 600;
+line-height: 1.3;
+}
