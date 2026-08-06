@@ -1,0 +1,229 @@
+/* ===========================
+   NOTICE PAGE
+=========================== */
+
+.notice-page{
+    width:100%;
+    background:#0d0d0d;
+    color:white;
+    min-height:100vh;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.notice-hero{
+    background:linear-gradient(135deg,#0d0d0d,#2b0d46,#0d0d0d);
+    text-align:center;
+    padding:90px 20px;
+}
+
+.notice-hero h1{
+    font-size:55px;
+    color:#b56cff;
+    margin-bottom:20px;
+}
+
+.notice-hero p{
+    color:#d8d8d8;
+    font-size:18px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* ===========================
+   COMMON SECTION
+=========================== */
+
+.notice-section{
+    width:90%;
+    margin:70px auto;
+}
+
+.notice-section h2{
+    font-size:38px;
+    color:#b56cff;
+    margin-bottom:35px;
+    border-left:5px solid #8a2be2;
+    padding-left:15px;
+}
+
+/* ===========================
+   GRIDS
+=========================== */
+
+.notice-grid,
+.event-grid,
+.circular-grid,
+.download-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+/* ===========================
+   NOTICE CARD
+=========================== */
+
+.notice-card{
+    background:#1a1a1a;
+    border:1px solid #8a2be2;
+    border-radius:15px;
+    padding:30px;
+    transition:.4s;
+}
+
+.notice-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(138,43,226,.6);
+}
+
+.notice-card .date{
+    display:inline-block;
+    color:#b56cff;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.notice-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.notice-card p{
+    color:#d5d5d5;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.notice-card button{
+    background:#8a2be2;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.notice-card button:hover{
+    background:#b56cff;
+}
+
+/* ===========================
+   EVENTS
+=========================== */
+
+.event-card{
+    background:#1a1a1a;
+    border:1px solid #8a2be2;
+    border-radius:15px;
+    padding:30px;
+    transition:.4s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(138,43,226,.6);
+}
+
+.event-card h3{
+    color:#b56cff;
+    margin-bottom:15px;
+}
+
+.event-card p{
+    color:#d5d5d5;
+    margin:10px 0;
+}
+
+.event-card button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#8a2be2;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.event-card button:hover{
+    background:#b56cff;
+}
+
+/* ===========================
+   CIRCULARS
+=========================== */
+
+.circular-card{
+    background:#1a1a1a;
+    border:1px solid #8a2be2;
+    border-radius:15px;
+    padding:30px;
+    font-size:20px;
+    transition:.4s;
+}
+
+.circular-card:hover{
+    background:#8a2be2;
+    transform:translateY(-8px);
+}
+
+/* ===========================
+   DOWNLOADS
+=========================== */
+
+.download-card{
+    background:#1a1a1a;
+    border:1px solid #8a2be2;
+    border-radius:15px;
+    padding:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:.4s;
+}
+
+.download-card:hover{
+    box-shadow:0 0 20px rgba(138,43,226,.6);
+}
+
+.download-card span{
+    color:#d5d5d5;
+}
+
+.download-card button{
+    background:#8a2be2;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.download-card button:hover{
+    background:#b56cff;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.notice-hero h1{
+    font-size:38px;
+}
+
+.notice-section h2{
+    font-size:28px;
+}
+
+.download-card{
+    flex-direction:column;
+    gap:15px;
+}
+
+}

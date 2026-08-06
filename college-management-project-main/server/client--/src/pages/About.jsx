@@ -48,8 +48,13 @@ function About() {
         <div className="overlay"></div>
 
         <div className="hero-content">
-          <h1>About Our College</h1>
-
+          <h1>Gandhi Engineering College</h1>
+          <h2>About Our College</h2>
+          <img
+  src="/collegelogo.jpg"
+  alt="Gandhi Engineering College Logo"
+  className="college-logo"
+/>
           <p>
             Empowering students with quality education, innovation,
             leadership and career excellence.
