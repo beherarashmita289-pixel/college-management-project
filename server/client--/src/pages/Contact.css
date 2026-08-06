@@ -1,1 +1,126 @@
+.contact-container {
 
+    max-width: 1100px;
+margin: 0 auto;
+padding: 40px 20px;
+color: #ffffff;
+}
+
+.contact-title {
+font-size: 2.5rem;
+text-align: center;
+margin-bottom: 8px;
+color: #38bdf8;
+font-weight: 700;
+}
+
+.contact-subtitle {
+text-align: center;
+color: #94a3b8;
+margin-bottom: 40px;
+font-size: 1.1rem;
+}
+
+.contact-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 30px;
+}
+
+.info-card,
+.form-card {
+background-color: #1e293b;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-heading {
+color: #f8fafc;
+margin-bottom: 15px;
+font-size: 1.5rem;
+font-weight: 600;
+}
+
+.info-text {
+color: #cbd5e1;
+line-height: 1.6;
+margin-bottom: 25px;
+}
+
+.detail-item {
+margin-bottom: 20px;
+color: #38bdf8;
+}
+
+.detail-text {
+color: #f1f5f9;
+margin: 4px 0 0 0;
+font-size: 0.95rem;
+}
+
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.input-group {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.input-group label {
+color: #cbd5e1;
+font-size: 0.9rem;
+}
+
+.input-group input,
+.input-group textarea {
+padding: 12px;
+border-radius: 6px;
+border: 1px solid #334155;
+background-color: #0f172a;
+color: #ffffff;
+font-size: 0.95rem;
+outline: none;
+transition: border-color 0.2s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+border-color: #38bdf8;
+}
+
+.input-group textarea {
+resize: vertical;
+}
+
+.submit-btn {
+padding: 12px;
+background-color: #0284c7;
+color: #ffffff;
+border: none;
+border-radius: 6px;
+font-size: 1rem;
+font-weight: bold;
+cursor: pointer;
+margin-top: 10px;
+transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-btn:hover {
+background-color: #0369a1;
+transform: translateY(-2px);
+}
+
+.success-banner {
+background-color: #166534;
+color: #4ade80;
+padding: 12px;
+border-radius: 6px;
+margin-bottom: 15px;
+font-size: 0.9rem;
+text-align: center;
+}
